@@ -113,7 +113,7 @@ export default function Sidebar( {
 						src={ merodietLogo }
 						alt=""
 					/>
-					<div className="merodiet-brand-name">MeroDiet</div>
+					<div className="merodiet-brand-name">Simple Diet Plan</div>
 				</div>
 
 				<nav className="merodiet-nav-group">

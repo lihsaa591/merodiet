@@ -91,8 +91,8 @@ return array(
 	'admin'     => array(
 		'pages' => array(
 			array(
-				'page_title'       => __( 'MeroDiet', 'merodiet' ),
-				'menu_title'       => __( 'MeroDiet', 'merodiet' ),
+				'page_title'       => __( 'Simple Diet Plan', 'merodiet' ),
+				'menu_title'       => __( 'Simple Diet Plan', 'merodiet' ),
 				'capability'       => 'manage_merodiet_clients',
 				'menu_slug'        => 'merodiet',
 				'mount_element_id' => 'merodiet-admin-app',

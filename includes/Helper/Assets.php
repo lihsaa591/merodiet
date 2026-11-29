@@ -35,7 +35,7 @@ final class Assets {
 			wp_die(
 				esc_html(
 					sprintf(
-						'MeroDiet: missing build asset "%s.asset.php" — run the JS build before activating this plugin.',
+						'Simple Diet Plan: missing build asset "%s.asset.php" — run the JS build before activating this plugin.',
 						$entry
 					)
 				)

@@ -55,7 +55,7 @@ if ( ! file_exists( $merodiet_autoloader ) ) {
 		static function () {
 			printf(
 				'<div class="notice notice-error"><p>%s</p></div>',
-				esc_html__( 'MeroDiet: run "composer install" before activating this plugin.', 'merodiet' )
+				esc_html__( 'Simple Diet Plan: run "composer install" before activating this plugin.', 'merodiet' )
 			);
 		}
 	);
