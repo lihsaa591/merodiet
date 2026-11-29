@@ -1,4 +1,4 @@
-# DEVELOPMENT.md — MeroDiet
+# DEVELOPMENT.md — Simple Diet Plan
 
 Practical developer setup and workflow. For the visual design system, see `DESIGN.md`. For the product/page specs, see `JOURNEY.md`.
 
