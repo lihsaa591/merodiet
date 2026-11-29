@@ -1,4 +1,4 @@
-=== Simple Diet Plan – Meal Planner & Client Portal for Dietitians ===
+=== Simple Diet Plan – Meal Planner & Client Portal ===
 Contributors: lihsaa
 Tags: dietitian, meal planner, diet plan, client portal, nutrition
 Requires at least: 6.9
