@@ -1,6 +1,6 @@
-=== MeroDiet – Meal Planner & Client Management for Dietitians ===
+=== Simple Diet Plan – Meal Planner & Client Portal for Dietitians ===
 Contributors: lihsaa
-Tags: client management, client portal, meal planner, nutrition, health
+Tags: dietitian, meal planner, diet plan, client portal, nutrition
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.1
@@ -8,11 +8,11 @@ Stable tag: 0.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Meal plans, client portal and food logs for dietitians and nutritionists, with USDA nutrition data and a dashboard of client progress.
+Build meal plans, share them with clients in a simple portal, and track food logs and progress. Made for dietitians and nutritionists.
 
 == Description ==
 
-MeroDiet is a practice management tool for dietitians and nutritionists. It lives in your WordPress admin, so you can keep your clients, meal plans and progress notes in one place on your own website, without a separate monthly subscription.
+Simple Diet Plan (also known by its plugin folder name, MeroDiet) is a practice management tool for dietitians and nutritionists. It lives in your WordPress admin, so you can keep your clients, meal plans and progress notes in one place on your own website, without a separate monthly subscription.
 
 You build a meal plan, give it to a client, and the client follows it from a simple page on your site. You then see how they are doing.
 

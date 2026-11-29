@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       MeroDiet – Meal Planner & Client Management for Dietitians
+ * Plugin Name:       Simple Diet Plan – Meal Planner & Client Portal for Dietitians
  * Plugin URI:        https://github.com/lihsaa591/merodiet
- * Description:       Meal plans, client portal and food logs for dietitians and nutritionists, with USDA nutrition data and a dashboard of client progress.
+ * Description:       Build meal plans, share them with clients in a simple portal, and track food logs and progress. Made for dietitians and nutritionists.
  * Version:           0.1.3
  * Requires at least: 6.9
  * Requires PHP:      8.1
