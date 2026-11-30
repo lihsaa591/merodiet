@@ -4,7 +4,7 @@ Tags: dietitian, meal planner, diet plan, client portal, nutrition
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.1.3
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,7 +27,7 @@ You build a meal plan, give it to a client, and the client follows it from a sim
 
 * **Client list.** Add clients, and send invitations to the client portal.
 * **Meal plans.** Build plans made of days and meals, using a recipe builder and your own custom foods.
-* **Nutrition numbers.** Calories and nutrients come from USDA FoodData Central, a free and trusted public food database.
+* **Nutrition numbers.** Calories and nutrients come from USDA FoodData Central, a free and trusted public food database. A built-in set of about 190 common foods works right away, with no setup. Add a free API key to search the full database.
 * **Fixed plan totals.** When you give a plan to a client, its totals are saved at that moment. Later changes to the food data will not quietly change a plan the client already has.
 * **Dashboard.** See compliance and recent activity across your clients.
 * **Emails.** Edit the emails sent to clients, and turn on a daily digest of client activity.
@@ -45,7 +45,7 @@ Registered dietitians, nutritionists and nutrition coaches who work with individ
 
 = Good to know =
 
-* You need a free USDA FoodData Central API key. Simple Diet Plan guides you to get one in Settings.
+* Food search works out of the box with a built-in set of about 190 common foods. To search the full USDA database, add a free USDA FoodData Central API key in Settings. Simple Diet Plan guides you to get one.
 * Simple Diet Plan adds two user roles, `practitioner` and `nutrition_client`. All access is limited to these roles.
 * Simple Diet Plan is a record-keeping and planning tool. It does not give medical advice.
 
@@ -68,7 +68,7 @@ Simple Diet Plan has one third-party service, and it is only contacted by a prac
   * Endpoint: https://api.nal.usda.gov/fdc/v1
   * Data sent: the food search text or food ID being requested, and the API key you enter in Simple Diet Plan settings.
   * When: only when a food is not already cached locally.
-  * You need your own free API key: https://fdc.nal.usda.gov/api-key-signup.html
+  * To search beyond the built-in foods you need your own free API key: https://fdc.nal.usda.gov/api-key-signup.html
 
 Emails (client invitations, plan notifications, the daily digest) are sent through your site's own mail setup using `wp_mail()`. Simple Diet Plan does not connect to an email service itself, so any SMTP or email plugin you use applies.
 
@@ -82,14 +82,14 @@ Client records, plans, food logs and measurements are stored in custom tables in
 
 1. Upload the `merodiet` folder to `/wp-content/plugins/`, or install it from the Plugins screen.
 2. Activate the plugin.
-3. Open **Simple Diet Plan** in the admin menu and enter your USDA FoodData Central API key under Settings.
+3. Open **Simple Diet Plan** in the admin menu. Optionally, enter a free USDA FoodData Central API key under Settings to search the full food database.
 4. Invite your first client.
 
 == Frequently Asked Questions ==
 
 = Do I need an API key? =
 
-Yes. A free USDA FoodData Central key is required for food search and nutrient data.
+No. A built-in set of about 190 common foods works without one. A free USDA FoodData Central key lets you search the full USDA database.
 
 = What happens to my data if I uninstall? =
 
@@ -114,6 +114,12 @@ WordPress 6.6+ and PHP 8.1+.
 
 == Changelog ==
 
+= 0.2.0 =
+* Renamed to Simple Diet Plan. The plugin folder and slug stay `merodiet`.
+* New: a built-in set of about 190 common foods, so you can build recipes and plans without a USDA API key. Add a key to search the full database.
+* Lowered the minimum WordPress version to 6.6.
+* Updated the directory listing text, tags, screenshots and banner.
+
 = 0.1.3 =
 * Restored the animated plugin icon in the directory listing.
 
@@ -129,6 +135,9 @@ WordPress 6.6+ and PHP 8.1+.
 * Pre-release; first submission to the WordPress.org directory (review version).
 
 == Upgrade Notice ==
+
+= 0.2.0 =
+Renamed to Simple Diet Plan, and food search now works without a USDA key. Your data and settings are unchanged.
 
 = 0.1.3 =
 Listing assets only; no functional changes.

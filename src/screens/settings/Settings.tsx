@@ -130,7 +130,7 @@ export default function Settings() {
 							} }
 						>
 							{ __(
-								'Required for recipe and plan building — this key lets Simple Diet Plan search and pull nutrient data from the USDA FoodData Central database. Get a free key at api.data.gov/signup.',
+								'Optional — this key lets Simple Diet Plan search the full USDA FoodData Central database. Without one, search uses a built-in set of common foods. Get a free key at api.data.gov/signup.',
 								'merodiet'
 							) }
 						</p>
