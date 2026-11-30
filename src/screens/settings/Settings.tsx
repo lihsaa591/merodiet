@@ -130,7 +130,7 @@ export default function Settings() {
 							} }
 						>
 							{ __(
-								'Required for recipe and plan building — this key lets MeroDiet search and pull nutrient data from the USDA FoodData Central database. Get a free key at api.data.gov/signup.',
+								'Required for recipe and plan building — this key lets Simple Diet Plan search and pull nutrient data from the USDA FoodData Central database. Get a free key at api.data.gov/signup.',
 								'merodiet'
 							) }
 						</p>
@@ -232,7 +232,7 @@ export default function Settings() {
 							} }
 						>
 							{ __(
-								'By default your clients, plans, logs and measurements are kept when you delete the plugin. Turn this on to permanently remove all MeroDiet data when the plugin is deleted.',
+								'By default your clients, plans, logs and measurements are kept when you delete the plugin. Turn this on to permanently remove all Simple Diet Plan data when the plugin is deleted.',
 								'merodiet'
 							) }
 						</p>
@@ -258,7 +258,7 @@ export default function Settings() {
 								}
 							/>
 							{ __(
-								'Delete all MeroDiet data when the plugin is deleted',
+								'Delete all Simple Diet Plan data when the plugin is deleted',
 								'merodiet'
 							) }
 						</label>

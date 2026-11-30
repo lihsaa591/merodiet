@@ -86,7 +86,7 @@ export default function App() {
 
 	useEffect( () => {
 		if ( active ) {
-			document.title = `${ active.label } — MeroDiet`;
+			document.title = `${ active.label } — Simple Diet Plan`;
 		}
 	}, [ active ] );
 
