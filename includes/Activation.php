@@ -12,6 +12,8 @@ namespace MeroDiet;
 use MeroDiet\Clients\PortalRewrite;
 use MeroDiet\Database\Migrator;
 use MeroDiet\Email\DigestScheduler;
+use MeroDiet\Nutrition\FoodCache;
+use MeroDiet\Nutrition\StarterFoods;
 use MeroDiet\Roles\RoleRegistrar;
 
 /**
@@ -27,6 +29,8 @@ final class Activation {
 	public static function activate(): void {
 		$migrator = new Migrator( MERODIET_PATH . 'database/migrations', 'merodiet_applied_migrations' );
 		$migrator->migrate();
+
+		( new StarterFoods( new FoodCache(), MERODIET_PATH . 'data/starter-foods.json' ) )->seed_if_needed();
 
 		update_option( 'merodiet_db_version', MERODIET_VERSION );
 

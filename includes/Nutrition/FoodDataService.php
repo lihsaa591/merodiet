@@ -57,11 +57,24 @@ class FoodDataService {
 	 * @return array{items: array<int, array<string, mixed>>, total_hits: int}|WP_Error
 	 */
 	public function search( string $query, bool $include_branded = false, int $page_size = 10, int $page = 1 ): array|WP_Error {
+		// Without a USDA key, search the locally stored foods (the bundled
+		// starter set) so a new install works before any setup.
+		if ( ! $this->client->has_api_key() ) {
+			return $this->cache->search_local( $query, $page_size, $page );
+		}
+
 		$data_types = $include_branded
 			? $this->data_types
 			: array_values( array_diff( $this->data_types, array( 'Branded' ) ) );
 
 		return $this->client->search( $query, $data_types, $page_size, $page );
+	}
+
+	/**
+	 * Whether searches reach USDA. False means only the local starter set is searched.
+	 */
+	public function has_api_key(): bool {
+		return $this->client->has_api_key();
 	}
 
 	/**

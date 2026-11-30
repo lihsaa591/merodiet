@@ -255,6 +255,8 @@ export interface FoodSearchResult {
 export interface FoodSearchResponse {
 	items: FoodSearchResult[];
 	has_more: boolean;
+	/** True when no USDA key is saved and only the bundled starter foods were searched. */
+	local_only?: boolean;
 }
 
 declare global {

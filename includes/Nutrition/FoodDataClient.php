@@ -72,6 +72,13 @@ final class FoodDataClient {
 	}
 
 	/**
+	 * Whether a USDA API key has been saved.
+	 */
+	public function has_api_key(): bool {
+		return '' !== trim( $this->api_key );
+	}
+
+	/**
 	 * Fetch full nutrient detail for one food.
 	 *
 	 * @param int $fdc_id USDA FoodData Central ID.

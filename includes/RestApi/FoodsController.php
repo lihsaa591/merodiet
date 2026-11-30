@@ -110,8 +110,9 @@ final class FoodsController extends AbstractPractitionerController {
 
 		return $this->success(
 			array(
-				'items'    => $result['items'],
-				'has_more' => $page * self::SEARCH_PAGE_SIZE < $result['total_hits'],
+				'items'      => $result['items'],
+				'has_more'   => $page * self::SEARCH_PAGE_SIZE < $result['total_hits'],
+				'local_only' => ! $this->food_data->has_api_key(),
 			)
 		);
 	}
