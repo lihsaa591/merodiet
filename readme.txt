@@ -1,7 +1,7 @@
 === MeroDiet – Meal Planner & Client Management for Dietitians ===
 Contributors: lihsaa
 Tags: client management, client portal, meal planner, nutrition, health
-Requires at least: 6.9
+Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
 Stable tag: 0.1.3
@@ -97,7 +97,7 @@ Data is preserved by default. To remove all MeroDiet tables, options and roles w
 
 = What are the requirements? =
 
-WordPress 6.9+ and PHP 8.1+.
+WordPress 6.6+ and PHP 8.1+.
 
 == Screenshots ==
 

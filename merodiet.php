@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/lihsaa591/merodiet
  * Description:       Meal plans, client portal and food logs for dietitians and nutritionists, with USDA nutrition data and a dashboard of client progress.
  * Version:           0.1.3
- * Requires at least: 6.9
+ * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            Aashil
  * License:           GPL-2.0-or-later
