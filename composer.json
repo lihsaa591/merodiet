@@ -3,7 +3,7 @@
 	"description": "Practice management for registered dietitians and nutritionists — meal planning, client compliance tracking, and USDA-backed nutrient calculations.",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
-	"homepage": "https://github.com/lihsaa591/merodiet",
+	"homepage": "https://github.com/lihsaa591/simple-diet-plan",
 	"keywords": [
 		"dietitian",
 		"nutritionist",
@@ -17,8 +17,8 @@
 		"php"
 	],
 	"support": {
-		"issues": "https://github.com/lihsaa591/merodiet/issues",
-		"source": "https://github.com/lihsaa591/merodiet"
+		"issues": "https://github.com/lihsaa591/simple-diet-plan/issues",
+		"source": "https://github.com/lihsaa591/simple-diet-plan"
 	},
 	"minimum-stability": "stable",
 	"prefer-stable": true,
