@@ -1,7 +1,7 @@
 === Simple Diet Plan – Meal Planner & Client Portal ===
 Contributors: lihsaa
 Tags: dietitian, meal planner, diet plan, client portal, nutrition
-Requires at least: 6.9
+Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
 Stable tag: 0.1.3
@@ -97,7 +97,7 @@ Data is preserved by default. To remove all Simple Diet Plan tables, options and
 
 = What are the requirements? =
 
-WordPress 6.9+ and PHP 8.1+.
+WordPress 6.6+ and PHP 8.1+.
 
 == Screenshots ==
 

@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/lihsaa591/merodiet
  * Description:       Build meal plans, share them with clients in a simple portal, and track food logs and progress. Made for dietitians and nutritionists.
  * Version:           0.1.3
- * Requires at least: 6.9
+ * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            Aashil
  * License:           GPL-2.0-or-later
