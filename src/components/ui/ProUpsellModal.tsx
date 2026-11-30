@@ -49,7 +49,7 @@ export default function ProUpsellModal( {
 					{ sprintf(
 						/* translators: %s: the locked feature's name */
 						__(
-							'%s is part of MeroDiet Pro. Upgrade to unlock it for your practice.',
+							'%s is part of Simple Diet Plan Pro. Upgrade to unlock it for your practice.',
 							'merodiet'
 						),
 						featureName

@@ -1,4 +1,4 @@
-# Contributing to MeroDiet
+# Contributing to Simple Diet Plan
 
 ## Setup
 
@@ -21,7 +21,7 @@ CI runs all of the above, plus a PHP 8.1/8.2/8.3 test matrix. A PR that doesn't 
 
 ## Scope discipline
 
-MeroDiet is a practice-management product, not a framework — see the plan's non-goals before adding scheduling, billing, clinical charting, or anything else outside the meal-plan/log/compliance loop.
+Simple Diet Plan is a practice-management product, not a framework — see the plan's non-goals before adding scheduling, billing, clinical charting, or anything else outside the meal-plan/log/compliance loop.
 
 ## Commit style
 

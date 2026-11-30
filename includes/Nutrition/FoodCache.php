@@ -98,6 +98,78 @@ class FoodCache {
 	}
 
 	/**
+	 * Search USDA foods already stored locally (the bundled starter set plus
+	 * anything previously searched), without calling USDA.
+	 *
+	 * Every whitespace-separated term must appear in the description; shorter
+	 * descriptions sort first so plain "apple raw" beats "apple pie filling".
+	 *
+	 * @param string $query    Search text.
+	 * @param int    $per_page Rows per page.
+	 * @param int    $page     1-indexed page.
+	 *
+	 * @return array{items: array<int, array{fdcId:int, description:string, dataType:string}>, total_hits: int}
+	 */
+	public function search_local( string $query, int $per_page = 15, int $page = 1 ): array {
+		global $wpdb;
+
+		$table = $wpdb->prefix . 'merodiet_foods';
+		$parts = preg_split( '/\s+/', trim( $query ) );
+		$terms = array_filter( false === $parts ? array() : $parts );
+
+		if ( empty( $terms ) ) {
+			return array(
+				'items'      => array(),
+				'total_hits' => 0,
+			);
+		}
+
+		$where  = array( 'source = %s' );
+		$params = array( 'usda' );
+
+		// Match each term at the start of a word, so "apple" finds "Apples, raw"
+		// but not "Pineapple".
+		foreach ( $terms as $term ) {
+			$like     = $wpdb->esc_like( $term );
+			$where[]  = '(description LIKE %s OR description LIKE %s OR description LIKE %s)';
+			$params[] = $like . '%';
+			$params[] = '% ' . $like . '%';
+			$params[] = '%-' . $like . '%';
+		}
+
+		$where_sql = implode( ' AND ', $where );
+		$offset    = max( 0, $page - 1 ) * $per_page;
+		$first     = $wpdb->esc_like( (string) reset( $terms ) ) . '%';
+
+		$total = (int) $wpdb->get_var(
+			$wpdb->prepare( "SELECT COUNT(*) FROM {$table} WHERE {$where_sql}", $params ) // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- table name from $wpdb->prefix; $where_sql holds only %s placeholders.
+		);
+
+		$rows = $wpdb->get_results(
+			$wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Placeholder count is built dynamically alongside $params.
+				"SELECT source_id, description, data_type FROM {$table} WHERE {$where_sql} ORDER BY (description LIKE %s) DESC, CHAR_LENGTH(description) ASC, description ASC LIMIT %d OFFSET %d", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- table name from $wpdb->prefix; $where_sql holds only %s placeholders.
+				array_merge( $params, array( $first, $per_page, $offset ) )
+			),
+			ARRAY_A
+		);
+
+		$items = array();
+
+		foreach ( (array) $rows as $row ) {
+			$items[] = array(
+				'fdcId'       => (int) $row['source_id'],
+				'description' => (string) $row['description'],
+				'dataType'    => (string) $row['data_type'],
+			);
+		}
+
+		return array(
+			'items'      => $items,
+			'total_hits' => $total,
+		);
+	}
+
+	/**
 	 * Resolve the internal foods.id for a (source, source_id) pair, if cached.
 	 *
 	 * @param string $source    e.g. "usda".

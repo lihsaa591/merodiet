@@ -68,6 +68,7 @@ function UsdaSearch( { onResolve }: FoodSearchProps ) {
 	const [ results, setResults ] = useState< FoodSearchResult[] >( [] );
 	const [ page, setPage ] = useState( 1 );
 	const [ hasMore, setHasMore ] = useState( false );
+	const [ localOnly, setLocalOnly ] = useState( false );
 	const [ isSearching, setIsSearching ] = useState( false );
 	const [ isLoadingMore, setIsLoadingMore ] = useState( false );
 	const [ resolvingId, setResolvingId ] = useState< number | null >( null );
@@ -117,6 +118,7 @@ function UsdaSearch( { onResolve }: FoodSearchProps ) {
 				append ? [ ...prev, ...response.items ] : response.items
 			);
 			setHasMore( response.has_more );
+			setLocalOnly( Boolean( response.local_only ) );
 			setPage( targetPage );
 		} catch ( error ) {
 			if ( ( error as { name?: string } )?.name === 'AbortError' ) {
@@ -232,6 +234,22 @@ function UsdaSearch( { onResolve }: FoodSearchProps ) {
 					/>
 				</Tooltip>
 			</div>
+
+			{ localOnly && (
+				<p
+					role="note"
+					style={ {
+						fontSize: '12.5px',
+						color: 'var(--ink-muted)',
+						margin: '0 0 12px',
+					} }
+				>
+					{ __(
+						'Searching the built-in starter foods. Add a free USDA API key in Settings to search the full database.',
+						'merodiet'
+					) }
+				</p>
+			) }
 
 			{ isSearching && (
 				<p style={ { fontSize: '12.5px', color: 'var(--ink-muted)' } }>

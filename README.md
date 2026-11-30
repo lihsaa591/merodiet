@@ -1,8 +1,10 @@
-# MeroDiet
+# Simple Diet Plan
+
+> Formerly MeroDiet. The plugin slug, folder and text domain remain `merodiet`.
 
 Practice management for registered dietitians and nutritionists — meal planning, client compliance tracking, and USDA-backed nutrient calculations.
 
-Every specialised competitor (Practice Better, Healthie, Nutrium) is a paid, standalone cloud SaaS. MeroDiet is self-hosted, at a fraction of their monthly cost, with the same core workflow: a practitioner builds an individualized meal plan, a client logs what they actually ate, and both sides see accurate, USDA-sourced nutrition numbers throughout.
+Every specialised competitor (Practice Better, Healthie, Nutrium) is a paid, standalone cloud SaaS. Simple Diet Plan is self-hosted, at a fraction of their monthly cost, with the same core workflow: a practitioner builds an individualized meal plan, a client logs what they actually ate, and both sides see accurate, USDA-sourced nutrition numbers throughout.
 
 ## What it does
 
