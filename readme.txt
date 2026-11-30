@@ -58,7 +58,7 @@ Simple Diet Plan is at an early stage. These features are planned and are not av
 * **GDPR tools.** Export and erase a client's data on request, to help you meet your privacy duties.
 * **Public REST API.** Documented endpoints so you can connect Simple Diet Plan to your own tools.
 * **MCP connector.** Let compatible AI assistants work with your Simple Diet Plan data, only when you allow it.
-* And more. Have an idea? Tell us at https://github.com/lihsaa591/merodiet/issues
+* And more. Have an idea? Tell us at https://github.com/lihsaa591/simple-diet-plan/issues
 
 = Use of 3rd Party Services =
 

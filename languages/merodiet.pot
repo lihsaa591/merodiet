@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: merodiet.php
-msgid "https://github.com/lihsaa591/merodiet"
+msgid "https://github.com/lihsaa591/simple-diet-plan"
 msgstr ""
 
 #. Description of the plugin

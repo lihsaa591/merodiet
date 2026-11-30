@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Simple Diet Plan – Meal Planner & Client Portal
- * Plugin URI:        https://github.com/lihsaa591/merodiet
+ * Plugin URI:        https://github.com/lihsaa591/simple-diet-plan
  * Description:       Build meal plans, share them with clients in a simple portal, and track food logs and progress. Made for dietitians and nutritionists.
  * Version:           0.2.0
  * Requires at least: 6.6
