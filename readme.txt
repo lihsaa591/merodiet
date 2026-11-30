@@ -115,7 +115,6 @@ WordPress 6.6+ and PHP 8.1+.
 == Changelog ==
 
 = 0.2.0 =
-* Renamed to Simple Diet Plan. The plugin folder and slug stay `merodiet`.
 * New: a built-in set of about 190 common foods, so you can build recipes and plans without a USDA API key. Add a key to search the full database.
 * Lowered the minimum WordPress version to 6.6.
 * Updated the directory listing text, tags, screenshots and banner.
@@ -137,7 +136,7 @@ WordPress 6.6+ and PHP 8.1+.
 == Upgrade Notice ==
 
 = 0.2.0 =
-Renamed to Simple Diet Plan, and food search now works without a USDA key. Your data and settings are unchanged.
+Food search now works without a USDA key. Your data and settings are unchanged.
 
 = 0.1.3 =
 Listing assets only; no functional changes.
